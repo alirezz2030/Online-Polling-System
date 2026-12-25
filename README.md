@@ -80,8 +80,9 @@ This project is licensed under the MIT License.
 **Alireza (alirezz2030)**  
 Python & Django Developer | Data Analysis  
 GitHub: [github.com/alirezz2030](https://github.com/alirezz2030)  
-LinkedIn: [linkedin.com/in/NarimanNamjo](https://linkedin.com/in/NarimanNamjo)
+LinkedIn: [www.linkedin.com/in/narimannamjo](https://www.www.linkedin.com/in/narimannamjo)
 
 ## 🔗 Share
 
 [![Share on LinkedIn](https://img.shields.io/badge/Share%20on-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/shareArticle?mini=true&url=https://github.com/alirezz2030/Online-Polling-System&title=Online%20Polling%20System&summary=A%20Django-based%20polling%20system%20for%20creating%2C%20voting%20on%2C%20and%20managing%20polls.&source=https://github.com/alirezz2030)
+
